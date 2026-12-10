@@ -176,6 +176,12 @@ gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalizatio
     {
      "@type": "ListItem",
      "position": 2,
+     "name": "Campaigns",
+     "item": "https://rubbercityschools.org/#campaigns"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "name": "School closures",
      "item": "https://rubbercityschools.org/closures/"
     }
@@ -229,8 +235,24 @@ button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible
 <style>
 .top{background:var(--bus);color:var(--busink)}
 .top a{color:var(--busink)}
-.home{display:inline-block;font-weight:700;font-size:15px;margin-bottom:14px;text-decoration:none;opacity:.85}
-.home:hover{opacity:1;text-decoration:underline}
+html{scroll-padding-top:84px}
+.sitebar{position:sticky;top:0;z-index:50;background:var(--bus);color:var(--busink);border-bottom:1px solid rgba(245,243,234,.18);padding:0 max(5vw,16px)}
+.sitebar.stuck{box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sitebar a{color:var(--busink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:6px 24px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:115%;font-size:20px;text-decoration:none;white-space:nowrap}
+.mark .ic{width:30px;height:30px}
+.nav nav{display:flex;gap:0 20px}
+.nav nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.nav nav a:hover,.nav nav a[aria-current]{text-decoration:underline}
+@media(max-width:760px){.nav{flex-wrap:wrap;padding:8px 0 0;min-height:0}.nav nav{width:100%;overflow-x:auto;scrollbar-width:none;gap:0 18px}.nav nav a{flex:none;font-size:15px}.mark{font-size:18px}.nav nav::-webkit-scrollbar{display:none}html{scroll-padding-top:110px}}
+.crumbs{font-size:15px;margin:0 0 14px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 8px}
+.crumbs li{display:flex;align-items:center;gap:8px}
+.crumbs li+li::before{content:"\203A";opacity:.6}
+.crumbs a{font-weight:700;text-decoration:none;opacity:.85}
+.crumbs a:hover{opacity:1;text-decoration:underline}
+.crumbs [aria-current]{opacity:.75}
 .hgrid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
 .top h1{font-size:clamp(36px,5.4vw,56px);font-weight:850;max-width:16ch;text-wrap:balance}
 .lede{font-size:18px;max-width:60ch;margin:14px 0 0}
@@ -252,10 +274,16 @@ button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible
 @media(min-width:900px){.hgrid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:end}}
 @media(max-width:600px){.envs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<div class="sitebar" id="sitebar">
+  <div class="wrap nav">
+    <a class="mark" href="../"><svg class="ic"><use href="#i-school"/></svg>Rubber City Schools</a>
+    <nav aria-label="Site"><a href="../#campaigns" aria-current="true">Campaigns</a><a href="../board/">School board</a><a href="../#facts">APS facts</a><a href="../#dates">Meetings</a><a href="../#about">About</a></nav>
+  </div>
+</div>
 <header class="top band">
   <div class="wrap hgrid">
     <div>
-      <a class="home" href="../">&larr; Rubber City Schools</a>
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../#campaigns">Campaigns</a></li><li><span aria-current="page">School closures</span></li></ol></nav>
       <h1>Six Akron schools could close. Write the people who decide.</h1>
       <p class="next"><b>Next public comment:</b> Akron Board of Education, Monday, December 21, 5:30 p.m., Sylvester Small Administration Building. Community meetings follow in January.</p>
       <p class="lede">Akron Public Schools has proposed closing East, Mason, McEbright, Portage Path and Windemere to cover a budget gap. Fill in your details once and this page writes a letter for each person who can change that. You send them from your own email.</p>
@@ -300,7 +328,7 @@ legend{font-weight:650;font-size:15px;margin-bottom:6px}
 .sentbox input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--ok)}
 .miss{font-size:14px;color:#b3261e;margin:8px 0 0}
 .flash{font-size:14px;color:var(--ok);font-weight:650}
-@media(min-width:900px){.work{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.form{position:sticky;top:16px}}
+@media(min-width:900px){.work{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.form{position:sticky;top:84px}}
 </style>
 <main class="band">
   <div class="wrap work">
@@ -536,5 +564,6 @@ $("reset").addEventListener("click",()=>{$("f").reset();store={d:{},sent:{}};sav
 render();
 }
 </script>
+<script>(function(){var b=document.getElementById("sitebar");if(!b)return;function f(){b.classList.toggle("stuck",window.scrollY>4)}window.addEventListener("scroll",f,{passive:true});f()})();</script>
 </body>
 </html>
