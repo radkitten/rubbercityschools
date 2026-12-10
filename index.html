@@ -101,7 +101,7 @@ gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalizatio
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#15171c,#f2f0ea);--mute:light-dark(#555a63,#a9adb5);--board:#24463a;--chalk:#f5f3ea;--red:#c8372d;--link:light-dark(#b8322a,#ff8f80);--tint:light-dark(#dcebe1,#2c4a3e);--tintink:light-dark(#24463a,#e3f0e6);--line:light-dark(#dcdde0,#33363d);--panel:light-dark(#f6f6f3,#1b1d21)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
+html{scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
@@ -138,12 +138,23 @@ a{color:var(--link)}
 <style>
 .top{background:var(--board);color:var(--chalk)}
 .top a{color:var(--chalk)}
-.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;margin-bottom:clamp(28px,5vw,56px)}
-.mark{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:115%;font-size:20px;text-decoration:none}
+.sitebar{position:sticky;top:0;z-index:50;background:var(--board);color:var(--chalk);border-bottom:1px solid rgba(245,243,234,.18);padding:0 max(5vw,16px)}
+.sitebar.stuck{box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sitebar a{color:var(--chalk)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:6px 24px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:115%;font-size:20px;text-decoration:none;white-space:nowrap}
 .mark .ic{width:30px;height:30px}
-.nav nav{display:flex;flex-wrap:wrap;gap:0 20px}
-.nav nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
-.nav nav a:hover{text-decoration:underline}
+.nav nav{display:flex;gap:0 20px}
+.nav nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.nav nav a:hover,.nav nav a[aria-current]{text-decoration:underline}
+@media(max-width:760px){.nav{flex-wrap:wrap;padding:8px 0 0;min-height:0}.nav nav{width:100%;overflow-x:auto;scrollbar-width:none;gap:0 18px}.nav nav a{flex:none;font-size:15px}.mark{font-size:18px}.nav nav::-webkit-scrollbar{display:none}html{scroll-padding-top:110px}}
+.crumbs{font-size:15px;margin:0 0 14px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 8px}
+.crumbs li{display:flex;align-items:center;gap:8px}
+.crumbs li+li::before{content:"\203A";opacity:.6}
+.crumbs a{font-weight:700;text-decoration:none;opacity:.85}
+.crumbs a:hover{opacity:1;text-decoration:underline}
+.crumbs [aria-current]{opacity:.75}
 .hero{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:center}
 .hero h1{font-size:clamp(38px,5.4vw,58px);font-weight:850;text-wrap:balance;max-width:13ch}
 .hero p{font-size:18px;max-width:50ch;margin:18px 0 0}
@@ -158,12 +169,14 @@ a{color:var(--link)}
 .idx span{font-size:15px;color:#3a3d44}
 @media(min-width:900px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px}}
 </style>
+<div class="sitebar" id="sitebar">
+  <div class="wrap nav">
+    <a class="mark" href="./"><svg class="ic"><use href="#i-school"/></svg>Rubber City Schools</a>
+    <nav aria-label="Site"><a href="#campaigns">Campaigns</a><a href="board/">School board</a><a href="#facts">APS facts</a><a href="#dates">Meetings</a><a href="#about">About</a></nav>
+  </div>
+</div>
 <header class="top band">
   <div class="wrap">
-    <div class="nav">
-      <a class="mark" href="./"><svg class="ic"><use href="#i-school"/></svg>Rubber City Schools</a>
-      <nav aria-label="Sections"><a href="#campaigns">Campaigns</a><a href="board/">School board</a><a href="#facts">APS facts</a><a href="#dates">Meetings</a><a href="#about">About</a></nav>
-    </div>
     <div class="hero">
       <div>
         <h1>Speaking up for Akron's public schools.</h1>
@@ -336,5 +349,6 @@ document.getElementById("share").addEventListener("click",async()=>{
 });
 }
 </script>
+<script>(function(){var b=document.getElementById("sitebar");if(!b)return;function f(){b.classList.toggle("stuck",window.scrollY>4)}window.addEventListener("scroll",f,{passive:true});f()})();</script>
 </body>
 </html>
