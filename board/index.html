@@ -262,12 +262,24 @@ a{color:var(--link)}
 <style>
 .top{background:var(--board);color:var(--chalk)}
 .top a{color:var(--chalk)}
-.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;margin-bottom:clamp(24px,4vw,44px)}
-.mark{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:115%;font-size:20px;text-decoration:none}
+html{scroll-padding-top:84px}
+.sitebar{position:sticky;top:0;z-index:50;background:var(--board);color:var(--chalk);border-bottom:1px solid rgba(245,243,234,.18);padding:0 max(5vw,16px)}
+.sitebar.stuck{box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sitebar a{color:var(--chalk)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:6px 24px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:115%;font-size:20px;text-decoration:none;white-space:nowrap}
 .mark .ic{width:30px;height:30px}
-.nav nav{display:flex;flex-wrap:wrap;gap:0 20px}
-.nav nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.nav nav{display:flex;gap:0 20px}
+.nav nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
 .nav nav a:hover,.nav nav a[aria-current]{text-decoration:underline}
+@media(max-width:760px){.nav{flex-wrap:wrap;padding:8px 0 0;min-height:0}.nav nav{width:100%;overflow-x:auto;scrollbar-width:none;gap:0 18px}.nav nav a{flex:none;font-size:15px}.mark{font-size:18px}.nav nav::-webkit-scrollbar{display:none}html{scroll-padding-top:110px}}
+.crumbs{font-size:15px;margin:0 0 14px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 8px}
+.crumbs li{display:flex;align-items:center;gap:8px}
+.crumbs li+li::before{content:"\203A";opacity:.6}
+.crumbs a{font-weight:700;text-decoration:none;opacity:.85}
+.crumbs a:hover{opacity:1;text-decoration:underline}
+.crumbs [aria-current]{opacity:.75}
 .ttl{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);align-items:end}
 .ttl h1{font-size:clamp(36px,5vw,54px);font-weight:850}
 .ttl p{font-size:18px;max-width:56ch;margin:14px 0 0}
@@ -279,12 +291,15 @@ a{color:var(--link)}
 .flash{font-size:14px;font-weight:650}
 @media(min-width:900px){.ttl{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px}}
 </style>
+<div class="sitebar" id="sitebar">
+  <div class="wrap nav">
+    <a class="mark" href="../"><svg class="ic"><use href="#i-school"/></svg>Rubber City Schools</a>
+    <nav aria-label="Site"><a href="../#campaigns">Campaigns</a><a href="./" aria-current="page">School board</a><a href="../#facts">APS facts</a><a href="../#dates">Meetings</a><a href="../#about">About</a></nav>
+  </div>
+</div>
 <header class="top band">
   <div class="wrap">
-    <div class="nav">
-      <a class="mark" href="../"><svg class="ic"><use href="#i-school"/></svg>Rubber City Schools</a>
-      <nav aria-label="Sections"><a href="../#campaigns">Campaigns</a><a href="./" aria-current="page">School board</a><a href="../#facts">APS facts</a><a href="../#dates">Meetings</a></nav>
-    </div>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><span aria-current="page">School board</span></li></ol></nav>
     <div class="ttl">
       <div>
         <h1>Know your Akron school board</h1>
@@ -429,5 +444,6 @@ document.getElementById("copyall").addEventListener("click",()=>copy([...documen
 document.getElementById("mem").addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(b)copy(b.dataset.copy,b.nextElementSibling)});
 }
 </script>
+<script>(function(){var b=document.getElementById("sitebar");if(!b)return;function f(){b.classList.toggle("stuck",window.scrollY>4)}window.addEventListener("scroll",f,{passive:true});f()})();</script>
 </body>
 </html>
