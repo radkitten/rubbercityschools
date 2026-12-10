@@ -8,6 +8,7 @@ Run by a current Akron Public Schools parent, former APS student and lifelong Ak
 
 - [Home](https://rubbercityschools.org/): The site's purpose, current campaigns, Akron Public Schools facts and upcoming public meetings.
 - [Proposed Akron school closures](https://rubbercityschools.org/closures/): The December 2026 proposal to close East, Mason, McEbright, Portage Path and Windemere community learning centers, enrollment versus capacity for each, the budget and voucher figures behind it, an FAQ, and a tool for writing the school board, mayor, city council and state legislators.
+- [LifeWise in Akron Public Schools](https://rubbercityschools.org/lifewise/): LifeWise Academy's off-site, school-day Bible classes in Akron Public Schools; Ohio's released-time law (HB 8, HB 96, HB 57) and what districts can and can't restrict; the APS board's September 2025 policy vote; arguments from supporters and critics; six guardrails the site asks the board to adopt; and an FAQ.
 - [Akron Board of Education guide](https://rubbercityschools.org/board/): All seven board members with roles, backgrounds, committee seats, term end dates, public statements on the closure plan, contact emails, and the May 11, 2026 vote on $11 million in budget reductions.
 
 ## Key facts (as of December 2026)
@@ -21,6 +22,9 @@ Run by a current Akron Public Schools parent, former APS student and lifelong Ak
 - In 2003 Akron voters raised the city income tax to rebuild nearly every school as a Community Learning Center (school by day, community center by night); the city and APS partnership runs through 2033.
 - The Akron Board of Education has seven members elected citywide to four-year nonpartisan terms: Barbara Sykes (president), Rene Molenaur (vice president), Summer Hall, Gregory Harrison, Nathan Jarosz, Karmaya Kelly and Phil Montgomery. Seats held by Sykes, Molenaur and Hall are up in November 2027.
 
+- Since April 9, 2025, Ohio law requires every school district to let students leave for off-site religious instruction with written parent consent, at least one period a week. LifeWise Academy, based in Hilliard, Ohio, operated in 303 Ohio districts in 2025-26. As of December 10, 2026, its Akron program page lists Seiberling CLC, grades 3 and 4, for pre-enrollment.
+- On September 22, 2025, the Akron board voted 4-3 to update its released-time policy (5223), treating all graded courses as core curriculum that students can't be released from.
+
 ## Sources
 
 - [Signal Akron: Akron Public Schools proposes six school closings](https://signalakron.org/akron-public-schools-proposes-closing-six-schools-2027-2028/)
@@ -28,3 +32,5 @@ Run by a current Akron Public Schools parent, former APS student and lifelong Ak
 - [Akron Beacon Journal: Answers to questions about proposed cuts](https://www.yahoo.com/news/us/articles/akron-public-schools-closing-answers-110421060.html)
 - [Ideastream: Akron community and school board question plan to close five schools](https://ideastream.org/education/2026-12-08/akron-community-and-school-board-question-plan-to-close-five-schools)
 - [Akron Public Schools board members](https://www.akronschools.com/district/board-of-education/board-members)
+- [Signal Akron: Can Akron public school students leave for religious class?](https://signalakron.org/akron-public-school-students-can-leave-for-religious-class-ohio-house-bill-8/)
+- [Ohio Department of Education and Workforce: Released time course requirements](https://education.ohio.gov/getattachment/Topics/Ohio-Education-Options/Released-Time-Course-Requirements-2025.pdf.aspx?lang=en-US)
