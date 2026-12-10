@@ -10,13 +10,13 @@ gtag('js',new Date());
 gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalization_signals:false});
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Six Akron schools could close | Rubber City Schools</title>
-<meta name="claude:search" content="A letter-writing kit for Akron residents who oppose the proposed closing of six Akron Public Schools buildings. Visitors enter their details, pick their city council ward and state legislators, and get ready-to-send letters for the school board, mayor, council member, state representative and state senator. Looks like a stack of addressed envelopes in chalkboard green, chalk white and apple red. Also called an advocacy action page or contact-your-representatives tool.">
+<title>Five Akron schools could close | Rubber City Schools</title>
+<meta name="claude:search" content="A letter-writing kit for Akron residents who oppose the proposed closing of five Akron Public Schools buildings. Visitors enter their details, pick their city council ward and state legislators, and get ready-to-send letters for the school board, mayor, council member, state representative and state senator. Looks like a stack of addressed envelopes in chalkboard green, chalk white and apple red. Also called an advocacy action page or contact-your-representatives tool.">
 <link rel="canonical" href="https://rubbercityschools.org/closures/">
-<meta name="description" content="Six Akron public school buildings could close. Write the school board, mayor, city council and state legislators in five minutes.">
+<meta name="description" content="Five Akron public school buildings could close. Write the school board, mayor, city council and state legislators in five minutes.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rubber City Schools">
-<meta property="og:title" content="Six Akron schools could close. Write the people who decide.">
+<meta property="og:title" content="Five Akron schools could close. Write the people who decide.">
 <meta property="og:description" content="Fill in your details once and get ready-to-send letters to the school board, mayor, your council member and your state legislators.">
 <meta property="og:url" content="https://rubbercityschools.org/closures/">
 <meta property="og:image" content="https://rubbercityschools.org/closures/og-image.png">
@@ -62,8 +62,8 @@ gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalizatio
    "@type": "WebPage",
    "@id": "https://rubbercityschools.org/closures/#webpage",
    "url": "https://rubbercityschools.org/closures/",
-   "name": "Six Akron schools could close. Write the people who decide.",
-   "description": "Six Akron public school buildings could close. Write the school board, mayor, city council and state legislators in five minutes.",
+   "name": "Five Akron schools could close. Write the people who decide.",
+   "description": "Five Akron public school buildings could close. Write the school board, mayor, city council and state legislators in five minutes.",
    "isPartOf": {
     "@id": "https://rubbercityschools.org/#website"
    },
@@ -284,7 +284,7 @@ html{scroll-padding-top:84px}
   <div class="wrap hgrid">
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../#campaigns">Campaigns</a></li><li><span aria-current="page">School closures</span></li></ol></nav>
-      <h1>Six Akron schools could close. Write the people who decide.</h1>
+      <h1>Five Akron schools could close. Write the people who decide.</h1>
       <p class="next"><b>Next public comment:</b> Akron Board of Education, Monday, December 21, 5:30 p.m., Sylvester Small Administration Building. Community meetings follow in January.</p>
       <p class="lede">Akron Public Schools has proposed closing East, Mason, McEbright, Portage Path and Windemere to cover a budget gap. Fill in your details once and this page writes a letter for each person who can change that. You send them from your own email.</p>
       <div class="facts" aria-label="Key numbers">
@@ -471,7 +471,7 @@ const HOUSE={32:["Jack Daniels","rep32@ohiohouse.gov"],33:["Veronica Sims","rep3
 const SENATE={27:["Kristina Roegner","sd27@ohiosenate.gov"],28:["Casey Weinstein","Weinstein@ohiosenate.gov"]};
 const CONN=[["parent","APS parent"],["alum","APS graduate"],["staff","APS teacher or staff"],["neighbor","Live near a school on the list"],["taxpayer","Akron taxpayer"]];
 const CONNTXT={parent:"an Akron Public Schools parent",alum:"an APS graduate",staff:"an APS teacher or staff member",neighbor:"a neighbor of one of the schools on the closure list",taxpayer:"an Akron taxpayer"};
-const SCHOOLS={all:["All six buildings",""],mason:["Mason CLC","Mason matters to me. It has 397 students in a building built for 400, and it gives families coats, gloves, weekend food bags and Christmas presents. For a lot of Middlebury families, it's the safety net."],mceb:["McEbright CLC","McEbright matters to me. It serves 314 students in a building built for 350. That's not an empty school."],wind:["Windemere CLC","Windemere matters to me. It serves 295 students in a building built for 350. That's not an empty school."],pp:["Portage Path CLC","Portage Path matters to me. Closing it would send kids past King CLC, which is already at 104% capacity, to Helen Arnold and Crouse. West side families would lose their neighborhood school and still not get the closest one."],east:["East CLC (middle and high)","East matters to me. About 900 middle and high schoolers would be split up across six other buildings, and East's neighborhoods would lose their anchor."]};
+const SCHOOLS={all:["All five buildings",""],mason:["Mason CLC","Mason matters to me. It has 397 students in a building built for 400, and it gives families coats, gloves, weekend food bags and Christmas presents. For a lot of Middlebury families, it's the safety net."],mceb:["McEbright CLC","McEbright matters to me. It serves 314 students in a building built for 350. That's not an empty school."],wind:["Windemere CLC","Windemere matters to me. It serves 295 students in a building built for 350. That's not an empty school."],pp:["Portage Path CLC","Portage Path matters to me. Closing it would send kids past King CLC, which is already at 104% capacity, to Helen Arnold and Crouse. West side families would lose their neighborhood school and still not get the closest one."],east:["East CLC (middle and high)","East matters to me. About 900 middle and high schoolers would be split up across six other buildings, and East's neighborhoods would lose their anchor."]};
 const $=id=>document.getElementById(id);
 const opt=(v,t)=>{const o=document.createElement("option");o.value=v;o.textContent=t;return o};
 $("school").append(...Object.entries(SCHOOLS).map(([k,v])=>opt(k,v[0])));
@@ -515,7 +515,7 @@ function letters(d){
 }
 function stateLetter(t,who,d,p,ex){
   const lname=who?who[0].split(" ").slice(-1)[0]:"[name]";
-  return `Dear ${t} ${lname},\n\nI'm your constituent${d.addr?" at "+d.addr+", Akron, OH "+d.zip:""}. ${p.intro.replace("I'm ","I'm also ")}\n\n${ex}Akron Public Schools is proposing to close six schools serving about 2,100 students and cut up to 175 more jobs to address a projected $87.6 million deficit. Even then, the district's own CFO says more cuts are coming unless state funding changes. That makes this your fight too.\n\n${VOUCH}\n\nThe schools on the list aren't failing or empty. Mason has 397 students in a 400-seat building. These are Community Learning Centers that Akron voters taxed themselves to build, and closing them crowds kids into schools like King CLC that are already over capacity.\n\nI'm asking you to:\n\n1. Fully fund the Fair School Funding Plan and stop routing public school dollars to private tuition through EdChoice expansion.\n2. Oppose Senate Bill 311, which would force districts to lease or sell buildings under 60% capacity.\n3. Work on a real funding fix instead of defending EdChoice in court after it was ruled unconstitutional.\n4. Speak publicly about what this is doing to Akron's kids and neighborhoods.\n\nPlease let me know where you stand on each of these.\n\nThank you,\n\n${p.sig}`;
+  return `Dear ${t} ${lname},\n\nI'm your constituent${d.addr?" at "+d.addr+", Akron, OH "+d.zip:""}. ${p.intro.replace("I'm ","I'm also ")}\n\n${ex}Akron Public Schools is proposing to close five schools serving about 2,100 students and cut up to 175 more jobs to address a projected $87.6 million deficit. Even then, the district's own CFO says more cuts are coming unless state funding changes. That makes this your fight too.\n\n${VOUCH}\n\nThe schools on the list aren't failing or empty. Mason has 397 students in a 400-seat building. These are Community Learning Centers that Akron voters taxed themselves to build, and closing them crowds kids into schools like King CLC that are already over capacity.\n\nI'm asking you to:\n\n1. Fully fund the Fair School Funding Plan and stop routing public school dollars to private tuition through EdChoice expansion.\n2. Oppose Senate Bill 311, which would force districts to lease or sell buildings under 60% capacity.\n3. Work on a real funding fix instead of defending EdChoice in court after it was ruled unconstitutional.\n4. Speak publicly about what this is doing to Akron's kids and neighborhoods.\n\nPlease let me know where you stand on each of these.\n\nThank you,\n\n${p.sig}`;
 }
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let current=[];
