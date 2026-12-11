@@ -100,7 +100,7 @@ gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalizatio
    LAYOUT green band: mission left, pinned card right; campaigns; APS numbers; board; dates; about; green footer */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#15171c,#f2f0ea);--mute:light-dark(#555a63,#a9adb5);--board:#24463a;--chalk:#f5f3ea;--red:#c8372d;--link:light-dark(#b8322a,#ff8f80);--tint:light-dark(#dcebe1,#2c4a3e);--tintink:light-dark(#24463a,#e3f0e6);--line:light-dark(#dcdde0,#33363d);--panel:light-dark(#f6f6f3,#1b1d21)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
@@ -291,6 +291,7 @@ a{color:var(--link)}
 .dates{background:var(--panel);border-block:1px solid var(--line)}
 .dl{list-style:none;padding:0;margin:22px 0 0;max-width:860px}
 .dl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.dl li[hidden]{display:none}
 .dl li:last-child{border-bottom:1px solid var(--line)}
 .dl .d{font-weight:850;font-stretch:112%;font-size:20px;line-height:1.1;white-space:nowrap}
 .dl .d small{display:block;font-weight:500;font-size:14px;color:var(--mute);font-stretch:100%}
