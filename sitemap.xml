@@ -16,6 +16,11 @@
     <image:image><image:loc>https://rubbercityschools.org/lifewise/og-image.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://rubbercityschools.org/statehouse/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://rubbercityschools.org/statehouse/og-image.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://rubbercityschools.org/board/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>

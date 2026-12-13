@@ -8,6 +8,7 @@ Static site for [rubbercityschools.org](https://rubbercityschools.org/): Akron n
 - `/closures/` campaign page and letter builder for the proposed APS school closures
 - `/board/` Akron Board of Education guide
 - `/lifewise/` LifeWise and released-time campaign page
+- `/statehouse/` state policy campaign page (vouchers, school funding, SB 311)
 - `/contact/` contact form (Cloudflare Turnstile + Google Apps Script on radkitten@gmail.com)
 
 ## Page defaults
