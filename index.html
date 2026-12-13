@@ -292,6 +292,13 @@ a{color:var(--link)}
 .dl{list-style:none;padding:0;margin:22px 0 0;max-width:860px}
 .dl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--line)}
 .dl li[hidden]{display:none}
+.watch{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px 16px;align-items:center;margin-top:22px;padding:18px 20px;border:2px solid var(--ink);border-radius:12px;max-width:860px}
+.watch svg{width:40px;height:40px;fill:none;stroke:var(--red);stroke-width:1.8;stroke-linejoin:round;color:var(--red)}
+.watch h3{font-size:18px;margin:0 0 4px}
+.watch p{margin:0}
+.watch .btn{grid-column:2;justify-self:start}
+@media(min-width:800px){.watch{grid-template-columns:44px minmax(0,1fr) auto}.watch .btn{grid-column:auto}}
+@media(max-width:599px){.watch{grid-template-columns:minmax(0,1fr)}.watch svg{width:32px;height:32px}.watch .btn{grid-column:1;justify-self:stretch;justify-content:center;text-align:center}}
 .dl li:last-child{border-bottom:1px solid var(--line)}
 .dl .d{font-weight:850;font-stretch:112%;font-size:20px;line-height:1.1;white-space:nowrap}
 .dl .d small{display:block;font-weight:500;font-size:14px;color:var(--mute);font-stretch:100%}
@@ -309,6 +316,11 @@ a{color:var(--link)}
       <li data-end="2027-01-31"><span class="d"><time datetime="2027-01-01">Jan</time><small>2027</small></span><div><h3>Community meetings on the school closure plan</h3><p>The district will hold meetings in each school cluster, then revise the plan based on feedback. Dates to be announced by APS.</p></div></li>
       <li id="nodates" hidden><span></span><div><p>No meetings posted right now. Check back soon.</p></div></li>
     </ul>
+    <div class="watch">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>
+      <div><h3>Can't make it in person? Watch from home.</h3><p>APS streams board and committee meetings live on its YouTube channel. Upcoming streams are listed there ahead of time, and past meetings stay up so you can catch up on what was said.</p></div>
+      <a class="btn" href="https://www.youtube.com/@akronschools/streams" rel="noopener">See live and past meetings</a>
+    </div>
     <p style="font-size:14px;color:var(--mute);margin-top:14px">Times and places can change. Confirm on the <a href="https://www.akronschools.com/">Akron Public Schools website</a> before you go.</p>
   </div>
 </section>
