@@ -84,7 +84,7 @@ gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalizatio
    },
    "primaryImageOfPage": "https://rubbercityschools.org/closures/og-image.png?v=6",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-17"
+   "dateModified": "2026-12-18"
   },
   {
    "@type": "FAQPage",
@@ -127,7 +127,7 @@ gtag('config','G-LBKMSMGNZN',{allow_google_signals:false,allow_ad_personalizatio
      "name": "When will the school board decide?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No vote has been scheduled. The board takes public comment at its December 21, 2026 meeting, the district will hold community meetings in January, and the administration has promised a revised plan that weighs community feedback."
+      "text": "No vote has been scheduled, and news reports expect one in February 2027. The board takes public comment at its December 21, 2026 meeting. The superintendent holds six Community Conversations in January 2027, all at 6 p.m.: January 6 at Buchtel CLC, January 7 at East CLC, January 12 at Ellet CLC, January 13 at Firestone CLC, January 14 at Garfield CLC and January 21 at the APS Administration Building, 10 N. Main St., which is livestreamed. The district says no final decisions have been made."
      }
     },
     {
@@ -285,7 +285,7 @@ html{scroll-padding-top:84px}
     <div>
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../#campaigns">Campaigns</a></li><li><span aria-current="page">School closures</span></li></ol></nav>
       <h1>Six Akron schools could close. Write the people who decide.</h1>
-      <p class="next"><b>Next public comment:</b> regular board meeting Monday, December 21, 5:30 p.m., 10 N. Main St. Community meetings follow in January. <b>New Dec. 16:</b> the board asked what a one-year delay would look like. <a href="#audit">Here's what happened.</a></p>
+      <p class="next"><b>Next public comment:</b> regular board meeting Monday, December 21, 5:30 p.m., 10 N. Main St. Then six Community Conversations in January, all at 6 p.m.: Jan. 6 Buchtel CLC, Jan. 7 East CLC, Jan. 12 Ellet CLC, Jan. 13 Firestone CLC, Jan. 14 Garfield CLC and Jan. 21 at 10 N. Main St. (livestreamed). <a href="../#dates">All dates</a>. <b>New Dec. 16:</b> the board asked what a one-year delay would look like. <a href="#audit">Here's what happened.</a></p>
       <p class="lede">Akron Public Schools has proposed closing East's middle and high schools, Mason, McEbright, Portage Path and Windemere to cover a budget gap. That's six schools in five buildings. Fill in your details once and this page writes a letter for each person who can change that. You send them from your own email.</p>
       <div class="facts" aria-label="Key numbers">
         <div><svg class="ic"><use href="#i-kids"/></svg><b>2,100</b><span>students in the buildings on the list</span></div>
@@ -482,7 +482,7 @@ legend{font-weight:650;font-size:15px;margin-bottom:6px}
       <details><summary>Why is Akron Public Schools proposing to close schools?</summary><p>The district projects an $87.6 million deficit by fiscal 2030 and says it must close a near-term budget gap of about $25 million. It estimates the closures would save about $82 million over four years, mostly by laying off about half the staff in each closing building.</p></details>
       <details><summary>Are the schools on the list under-enrolled?</summary><p>Most are not. Mason has 397 students in a building built for 400, McEbright 314 of 350, Windemere 295 of 350 and East 918 of 1,300. Reports on Portage Path differ, between 204 and 292 students in a 435-seat building.</p></details>
       <details><summary>How do vouchers affect the Akron Public Schools budget?</summary><p>The district says it loses about $33 million a year to EdChoice vouchers, used by about 3,400 Akron students, and spends another $3 million a year busing students to non-APS schools.</p></details>
-      <details><summary>When will the school board decide?</summary><p>No vote has been scheduled. The board takes public comment at its December 21, 2026 meeting, the district will hold community meetings in January, and the administration has promised a revised plan that weighs community feedback.</p></details>
+      <details><summary>When will the school board decide?</summary><p>No vote has been scheduled, and news reports expect one in February 2027. The board takes public comment at its December 21, 2026 meeting. The superintendent holds six Community Conversations in January 2027, all at 6 p.m.: January 6 at Buchtel CLC, January 7 at East CLC, January 12 at Ellet CLC, January 13 at Firestone CLC, January 14 at Garfield CLC and January 21 at the APS Administration Building, 10 N. Main St., which is livestreamed. The district says no final decisions have been made.</p></details>
       <details><summary>How can I weigh in?</summary><p>Speak during public comment at a board meeting, or use this page to send letters to the school board, the mayor, your city council member and your state legislators.</p></details>
     </div>
   </div>
@@ -526,7 +526,7 @@ FIELDS.forEach(k=>{if(store.d[k]!=null)$(k).value=store.d[k]});
 (store.d.conn||[]).forEach(k=>{const c=$("c-"+k);if(c)c.checked=true});
 const read=()=>{const d={};FIELDS.forEach(k=>d[k]=$(k).value.trim());d.conn=CONN.map(c=>c[0]).filter(k=>$("c-"+k).checked);return d};
 const list=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+(a.length>2?",":"")+" and "+a[a.length-1];
-const today=new Date();const meetLine=today<new Date(2026,11,22)?" I'll be following the December 21 board meeting.":"";
+const today=new Date();const meetLine=today<new Date(2026,11,22)?" I'll be following the December 21 board meeting and the January Community Conversations.":today<new Date(2027,0,22)?" I'll be following the January Community Conversations.":"";
 function parts(d){
   const who=["an Akron resident"].concat(d.conn.map(k=>CONNTXT[k]));
   const intro=`I'm ${list(who)}. Akron Public Schools has proposed closing East, Mason, McEbright, Portage Path and Windemere, and I'm writing to ask you to help stop it.`;
